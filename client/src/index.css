@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+/* Tes variables de couleurs personnalisées pour le Collège du Zanzan */
+@theme {
+  --color-zanzan-navy: #0A192F;
+  --color-zanzan-gold: #D4AF37;
+  --font-sans: "Poppins", ui-sans-serif, system-ui;
+  --font-montserrat: "Montserrat", sans-serif;
+}
+
+/* Importation des polices */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700;900&family=Poppins:wght@400;500;600;700&display=swap');
